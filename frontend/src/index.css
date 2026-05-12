@@ -1,0 +1,39 @@
+:root {
+  --bg-page: #050811;
+  --bg-surface: #0c1630;
+  --bg-panel: #101b35;
+  --bg-card: #121c39;
+  --text-primary: #e8f7ff;
+  --text-secondary: #b8d7ff;
+  --text-muted: #8ea8c7;
+  --border: rgba(88, 193, 255, 0.18);
+  --border-strong: rgba(72, 211, 172, 0.24);
+  --accent-blue: #4aa6ff;
+  --accent-green: #4cdc8c;
+  --accent-strong: #49ffdf;
+  --shadow: 0 25px 60px rgba(0, 0, 0, 0.35);
+}
+
+html, body, #root {
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  color: var(--text-primary);
+  background: radial-gradient(circle at top left, rgba(74, 166, 255, 0.14), transparent 22%),
+              radial-gradient(circle at bottom right, rgba(76, 220, 140, 0.12), transparent 22%),
+              linear-gradient(180deg, #03060f 0%, #050811 100%);
+}
+
+:focus {
+  outline: 2px solid rgba(74, 166, 255, 0.75);
+  outline-offset: 2px;
+}
+
+.progress {
+  position: absolute;
+  inset: 0;
+  z-index: 999;
+  background: rgba(0, 0, 0, 0.55) url('/loading.gif') no-repeat center center;
+  background-size: 52px 52px;
+}
